@@ -1,0 +1,1 @@
+[sudo apt install python3-pip](blob:https://mybinder.org/03f9cdcc-1845-4f3f-b8cb-5f396e58ecc3)
